@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Professional CV - ABDUL QADEER</title>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="cv-container">
+
+    <aside class="sidebar">
+        <img src="newp.jpeg" alt="Profile Image" class="profile-img">
+        <h1>ABDUL QADEER</h1>
+        <p class="tagline">Full Stack Developer</p>
+
+        <div class="contact-section">
+            <div class="contact-item"><i class="fas fa-phone"></i>03273726496</div>
+            <div class="contact-item"><i class="fas fa-envelope"></i>abdulqadeermh290786raza@gmail.com</div>
+            <div class="contact-item"><i class="fas fa-map-marker-alt"></i>Karachi, Sindh, Pakistan</div>
+        </div>
+
+        <div class="buttons">
+            <button onclick="downloadCV()" class="btn download">Download CV</button>
+            <button onclick="toggleDarkMode()" class="btn dark-btn">Dark Mode</button>
+        </div>
+    </aside>
+
+    <main class="content">
+
+        <section class="summary">
+            <h2 class="title">ABOUT ME</h2>
+            <p>Innovative Web Developer with experience in building responsive and modern websites using HTML, CSS, JavaScript and React.</p>
+        </section>
+
+        <section>
+            <h2 class="title">TECHNICAL SKILLS</h2>
+
+            <div class="skill-group">
+                <label>HTML & CSS</label>
+                <div class="progress-bar"><div class="fill" data-width="95%"></div></div>
+            </div>
+
+            <div class="skill-group">
+                <label>JavaScript</label>
+                <div class="progress-bar"><div class="fill" data-width="85%"></div></div>
+            </div>
+
+            <div class="skill-group">
+                <label>React & Node.js</label>
+                <div class="progress-bar"><div class="fill" data-width="80%"></div></div>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="title">EXPERIENCE</h2>
+            <div class="job">
+                <h4>Senior Web Developer</h4>
+                <span class="date">2021 - Present</span>
+                <p>Leading frontend team and building enterprise dashboards.</p>
+            </div>
+            <div class="job">
+                <h4>Junior Developer</h4>
+                <span class="date">2020 - 2022</span>
+                <p>Developed multiple client websites using modern technologies.</p>
+            </div>
+        </section>
+
+       <section>
+    <h2 class="title">EDUCATION</h2>
+
+    <div class="job">
+        <h4>B.A</h4>
+        <p>Allama Iqbal Open University</p>
+        <span class="date">2025</span>
+    </div>
+
+    <div class="job">
+        <h4>M.A Islamic Studies</h4>
+        <p>Jamia Faizan-e-Imam Ahmad Raza</p>
+        <span class="date">2026</span>
+    </div>
+</section>
+
+    </main>
+</div>
+
+<script>
+
+function downloadCV(){
+    window.print();
+}
+
+
+function toggleDarkMode(){
+    document.body.classList.toggle("dark-mode");
+}
+
+
+window.onload = function(){
+    const fills = document.querySelectorAll(".fill");
+    fills.forEach(fill=>{
+        fill.style.width = fill.getAttribute("data-width");
+    });
+};
+</script>
+
+</body>
+</html>
